@@ -1,0 +1,33 @@
+/* Twin Gardens page frame: the canvas carries the whole game. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #0d2b33;
+}
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage-wrap {
+  width: min(100vw, calc(100vh * 1.6));
+  line-height: 0;
+}
+#stage {
+  width: 100%;
+  height: auto;
+  display: block;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  cursor: pointer;
+  user-select: none;
+}
+#fallback {
+  display: none;
+  color: #fdf6df;
+  line-height: 1.4;
+  padding: 16px;
+}
